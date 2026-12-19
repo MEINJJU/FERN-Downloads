@@ -3,6 +3,12 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.7.0-alpha (26) – 19.12.2026
+- Neu: **Fußball** in der Seitenleiste. Die Übersicht zeigt laufende und
+  später am selben Tag beginnende Spiele aus den Programmdaten des Anbieters.
+- Mit OK startest du den Sender. Bei mehreren Übertragungen kannst du den
+  Sender auswählen.
+
 ## 0.6.9-alpha (25) – 10.12.2026
 - Artwork auf der Startseite passt jetzt in die Kacheln.
 - Die Backup-URL lässt sich direkt in den Einstellungen eingeben.
