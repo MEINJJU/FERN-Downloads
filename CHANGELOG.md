@@ -1,0 +1,58 @@
+# Changelog – FERN Alpha-Versionen
+
+Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
+Version ist ein Pre-Release mit dem Tag `v<Version>`.
+
+## 0.6.9-alpha (25) – 10.12.2026
+- Artwork auf der Startseite passt jetzt in die Kacheln.
+- Die Backup-URL lässt sich direkt in den Einstellungen eingeben.
+
+## 0.6.8-alpha (24) – 10.12.2026
+- Poster im Katalog passen in die Kacheln, der fokussierte Titel ist
+  vollständig lesbar.
+
+## 0.6.7-alpha (23) – 09.12.2026
+- Der automatische Wechsel auf die Backup-URL funktioniert auch für Serien und
+  Live-TV.
+
+## 0.6.6-alpha (22) – 09.12.2026
+- Neu: **Backup-URL**. Startet ein Film nicht oder bleibt er hängen, wechselt
+  FERN auf den zweiten Server und spielt an derselben Stelle weiter.
+
+## 0.6.5-alpha (21) – 06.12.2026
+- Nach dem Verlassen eines Live-Senders ist dieser Sender wieder ausgewählt.
+
+## 0.6.4-alpha (20) – 22.11.2026
+- OK pausiert und setzt fort im Player. Hoch/Runter bewegt den Fokus
+  zuverlässig.
+
+## 0.6.3-alpha (19) – 21.11.2026
+- Neu: **Filmfavoriten**.
+
+## 0.6.2-alpha (18) – 20.11.2026
+- Filme starten direkt an der gespeicherten Position.
+
+## 0.6.1-alpha (17) – 20.11.2026
+- Filme laufen immer über LibVLC. Neue App-Icons und TV-Banner.
+
+## 0.6.0-alpha (16) – 19.11.2026
+- Neues kompaktes Design. Hängende Filme wechseln automatisch auf LibVLC.
+
+## 0.5.4-diagnose (15) und 0.5.3-diagnose (14) – 19.11.2026
+- Diagnoseversionen mit genauerer Fehlerprotokollierung bei der Wiedergabe.
+
+## 0.5.2-alpha (13) – 19.11.2026
+- Tonspuren in **DTS** werden per Software wiedergegeben. Ab hier enthält
+  jedes Release die FFmpeg-Quellen.
+
+## 0.5.0-alpha (11) – 19.11.2026
+- Neu: **Live-TV** mit Programmführer, Senderfavoriten und Senderwechsel per
+  Hoch/Runter.
+- Neu: **Untertitel** (Aus/Deutsch/Englisch).
+
+## 0.4.2-alpha (10) – 18.11.2026
+- Neu: **Nach Updates suchen** in den Einstellungen.
+
+## 0.4.1-alpha (9) – 18.11.2026
+- Erste öffentliche Version: Serien, Filme, Weiterschauen, Suche, Tonspurwahl
+  und automatischer Start der nächsten Folge.
