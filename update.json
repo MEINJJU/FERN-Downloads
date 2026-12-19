@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.6.9-alpha",
-  "apkUrl": "https://github.com/MEINJJU/FERN-Downloads/releases/download/v0.6.9-alpha/FERN-0.6.9-alpha.apk",
-  "sha256": "a1d1128bf608e02cc84322c2ceb8ce9985257084f909e4eb1a37c84a3a55f3e3"
+    "versionCode":  26,
+    "versionName":  "0.7.0-alpha",
+    "apkUrl":  "https://github.com/MEINJJU/FERN-Downloads/releases/download/v0.7.0-alpha/FERN-0.7.0-alpha.apk",
+    "sha256":  "5fc3e279404fdafb74f02fed0231595c63ed88b06ecd9ca5ac1fa44ce335636e"
 }
