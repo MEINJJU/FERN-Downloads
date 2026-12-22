@@ -17,6 +17,23 @@ Version ist ein Pre-Release mit dem Tag `v<Version>`.
 **Hinweis**
 - Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
 
+## 0.8.0-alpha (28) – 20.12.2026
+- Neu: **warmes Design** mit dunklen Farben, Bernstein als Akzent und neuer
+  Schrift. Der Fokus ist überall klar zu erkennen.
+- Neu: **Tab-Leiste oben** statt Seitenleiste. Sie blendet sich beim Scrollen
+  aus und kommt ganz oben zurück.
+- Startseite und Details tönen den Hintergrund passend zum ausgewählten Titel.
+- Alle Bereiche wurden überarbeitet, vom Start über Live-TV und Fußball bis zu
+  Player und Einstellungen.
+- Nach dem Player ist zuverlässig wieder die zuletzt gesehene Folge ausgewählt.
+
+## 0.7.1-alpha (27) – 19.12.2026
+- Die APK ist deutlich kleiner: **40,5 statt 94,5 MiB**. Das Update lädt
+  schneller und braucht weniger Speicher. Funktionen ändern sich nicht.
+- Die APK enthält nur noch die Bibliotheken für ARM-Geräte wie den Fire TV.
+- Das Demo-Video ist kleiner. Seine Testtöne sind nur noch alle 30 Sekunden
+  kurz zu hören.
+
 ## 0.7.0-alpha (26) – 19.12.2026
 - Neu: **Fußball** in der Seitenleiste. Die Übersicht zeigt laufende und
   später am selben Tag beginnende Spiele aus den Programmdaten des Anbieters.
