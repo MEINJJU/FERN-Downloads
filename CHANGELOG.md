@@ -3,6 +3,20 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.1-alpha (32) – 22.12.2026
+
+**Neu**
+- Live-TV von vorne: Bei Sendern mit Archiv (↺) startest du laufende Sendungen von Beginn an und siehst vergangene Sendungen an.
+- Fußball ab Anpfiff: Laufende Spiele starten auf Sendern mit Archiv vom Beginn der Sendung.
+- Fußball-Favoriten und Erinnerungen: Merke dir Vereine und Wettbewerbe. FERN erinnert dich 5 Minuten vor Anpfiff, solange die App zu sehen ist.
+- Serienfavoriten mit der Reihe „Neue Folgen“, dazu „Neue Filme“ und „Neue Serien“ auf der Startseite.
+- Kategorien ausblenden und sortieren in den Einstellungen.
+- Schlaf-Timer, Bildformat und Tonversatz im Player.
+- **„Abspann beginnt hier“:** Der Countdown zur nächsten Folge startet schon am Abspann.
+
+**Hinweis**
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.7.0-alpha (26) – 19.12.2026
 - Neu: **Fußball** in der Seitenleiste. Die Übersicht zeigt laufende und
   später am selben Tag beginnende Spiele aus den Programmdaten des Anbieters.
