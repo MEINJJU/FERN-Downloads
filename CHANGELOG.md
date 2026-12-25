@@ -3,6 +3,20 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.2-alpha (33) – 25.12.2026
+
+**Schneller**
+- Die App startet mit weniger Nachladen: Serien und Filme sind sofort da und werden nur neu geladen, wenn sie älter als 6 Stunden sind.
+- Serien öffnen schneller, und Folgen starten ohne erneutes Laden.
+- Schon gesehene Poster stehen beim Zurückblättern sofort da.
+
+**Behoben**
+- Kurze Haker, wenn im Hintergrund ein neuer Katalog eintraf.
+
+**Hinweis**
+- Neue Titel können bis zu 6 Stunden später erscheinen. Sofort lädst du sie mit **Einstellungen → Katalog aktualisieren**. Der erste Start nach dem Update lädt einmal alles neu.
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.1-alpha (32) – 22.12.2026
 
 **Neu**
