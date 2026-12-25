@@ -3,6 +3,22 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.3-alpha (34) – 25.12.2026
+
+**Neue Einstellungen**
+- Links stehen die Bereiche Anbieter, Bibliothek, Wiedergabe sowie Updates und Info, rechts ihre Einstellungen. Rechts oder OK öffnet einen Bereich, Links oder Zurück führt zurück.
+- Die Backup-URL hat eine eigene Seite. Die Tastatur springt nicht mehr beim Vorbeilaufen auf.
+- Unter „Quelle“ wählst du zwischen deinem Anbieter und der Demo.
+- Die Kategorien von Live-TV, Serien und Filmen öffnen sich direkt aus der Bibliothek.
+
+**Behoben**
+- Meldungen wie „Anbieter verbunden.“ stehen jetzt unten und verschwinden von selbst.
+- Die Lizenzhinweise sind vollständig zu sehen.
+
+**Hinweis**
+- „Nach Updates suchen“ findest du jetzt unter **Einstellungen → Updates und Info**.
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.2-alpha (33) – 25.12.2026
 
 **Schneller**
