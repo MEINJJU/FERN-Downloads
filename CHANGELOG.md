@@ -3,6 +3,24 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.4-alpha (35) – 25.12.2026
+
+**Der Fokus bleibt in der oberen Leiste**
+- OK auf einem Reiter öffnet die Seite, der Fokus bleibt auf dem Reiter. Mit Links/Rechts geht es sofort weiter, erst Runter führt in den Inhalt, an die Stelle, an der du zuletzt warst.
+- Bei der Suche öffnet sich die Tastatur erst, wenn du hinuntergehst.
+- Links und Rechts enden am Rand einer Reihe, statt in eine andere Reihe zu springen.
+
+**Behoben**
+- Runter aus der Leiste blieb auf Start, Live-TV und Fußball manchmal ohne Wirkung.
+- Serien und Filme: Nach dem Scrollen kam man mit Hoch nicht mehr in die Leiste.
+- Live-TV: Links aus dem rechten Bereich führt wieder zum richtigen Sender.
+- Startseite, Details und Poster bleiben nach schnellem Hoch nicht mehr halb gescrollt stehen.
+- Seriendetails: „Zurück“ war mit gesetzter Abspann-Markierung unsichtbar.
+- Ein Spiel-Hinweis im Player konnte stehen bleiben.
+
+**Hinweis**
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.3-alpha (34) – 25.12.2026
 
 **Neue Einstellungen**
