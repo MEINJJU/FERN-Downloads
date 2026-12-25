@@ -3,6 +3,14 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.5-alpha (36) – 25.12.2026
+
+**Behoben**
+- Beim Öffnen einer Serie oder eines Films und beim Zurückgehen leuchtete kurz der Reiter „Start“ auf. Der Fokus springt jetzt direkt auf die neue Seite.
+
+**Hinweis**
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.4-alpha (35) – 25.12.2026
 
 **Der Fokus bleibt in der oberen Leiste**

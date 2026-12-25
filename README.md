@@ -6,17 +6,17 @@ Live-TV. Der Quellcode der App liegt in einem privaten Repository. Hier liegen
 nur die installierbaren APKs, ihre Prüfsummen, die LGPL-Quellarchive und der
 Update-Feed.
 
-**Aktuelle Version: 0.11.4 Alpha** (Versionscode 35, 25.12.2026) ·
+**Aktuelle Version: 0.11.5 Alpha** (Versionscode 36, 25.12.2026) ·
 [Was ist neu?](CHANGELOG.md)
 
 ## Erstinstallation
 
-Öffne den [direkten APK-Link](https://github.com/MEINJJU/FERN-Downloads/releases/download/v0.11.4-alpha/FERN-0.11.4-alpha.apk)
+Öffne den [direkten APK-Link](https://github.com/MEINJJU/FERN-Downloads/releases/download/v0.11.5-alpha/FERN-0.11.5-alpha.apk)
 in der App *Downloader* auf dem Fire TV. Bei einer vorhandenen
-FERN-Installation installierst du 0.11.4 Alpha als Update. Profile, Fortschritt
+FERN-Installation installierst du 0.11.5 Alpha als Update. Profile, Fortschritt
 und Einstellungen bleiben erhalten.
 
-[Release und Prüfsumme](https://github.com/MEINJJU/FERN-Downloads/releases/tag/v0.11.4-alpha)
+[Release und Prüfsumme](https://github.com/MEINJJU/FERN-Downloads/releases/tag/v0.11.5-alpha)
 · [Alle Versionen](https://github.com/MEINJJU/FERN-Downloads/releases)
 
 ## Updates
