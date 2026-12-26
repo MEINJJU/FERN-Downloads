@@ -3,6 +3,28 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.7-alpha (38) – 26.12.2026
+
+**Neu**
+- **Vereinslogos in der Fußball-Übersicht:** Laufende Spiele zeigen beide Vereine mit großem Logo links und rechts, spätere Spiele beide Vereine untereinander mit kleinem Logo. Lange Paarungen werden dadurch seltener abgeschnitten.
+- Einstellungen → Updates und Info nennt football-data.org als Quelle der Logos.
+
+**Hinweis**
+- Nationalteams und viele kleinere Vereine haben noch kein Logo und erscheinen mit einem Kürzel.
+- An football-data.org geht nur die Nummer des Logos, keine Zugangsdaten. Logos und Namen gehören den jeweiligen Vereinen.
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
+## 0.11.6-alpha (37) – 26.12.2026
+
+**Geändert**
+- **Startseite mit bildschirmfüllendem Bild:** Auch Titel, für die der Anbieter kein Querformat-Bild liefert, füllen unter „Weiterschauen“ jetzt den ganzen Bildschirm. Das Bild kommt vom Anbieter oder von TMDB, sonst wird das Cover vergrößert.
+- Einstellungen → Updates und Info nennt TMDB als Bildquelle.
+
+**Hinweis**
+- Beim ersten Start wird der Katalog einmal neu geladen. Bis dahin kann noch das Cover zu sehen sein.
+- An TMDB geht nur die TMDB-Nummer des Titels, keine Zugangsdaten.
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.5-alpha (36) – 25.12.2026
 
 **Behoben**
