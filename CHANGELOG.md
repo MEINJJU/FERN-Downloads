@@ -3,6 +3,23 @@
 Veröffentlichte Versionen, neueste zuerst. Versionscode in Klammern. Jede
 Version ist ein Pre-Release mit dem Tag `v<Version>`.
 
+## 0.11.8-alpha (39) – 26.12.2026
+
+**Neu**
+- **Fußball nach Spieltagen:** Neben „Heute“ stehen Bundesliga, Champions League, 2. Bundesliga und DFB-Pokal. Mit ◀ ▶ durch die Spieltage blättern, geordnet nach Anstoßzeit, mit Logos und Sender.
+- **Konferenz:** Steht über den gleichzeitigen Spielen, zu denen sie gehört.
+- **OK auf einem Spiel** startet den Sender, sobald die Sendung läuft. Vorher setzt oder entfernt OK die Erinnerung.
+
+**Verbessert**
+- **Deutlich flüssiger auf dem Fire TV Stick 4K:** beim Blättern in Serien rund 58 statt 36 Bilder pro Sekunde.
+- Wiederholungen, Kurzfassungen und Dokumentationen erscheinen nicht mehr als laufendes Spiel.
+- Beim Öffnen einer Serie leuchtet nicht mehr gelegentlich kurz der Reiter „Start“ auf.
+
+**Hinweis**
+- Sender und Konferenz erscheinen erst wenige Tage vor dem Spiel. Mit echten Bundesliga-Spielen lässt sich das erst ab dem 8. Januar prüfen.
+- Der Spielplan kommt von OpenLigaDB (www.openligadb.de, ODbL 1.0). Dorthin gehen keine Zugangsdaten.
+- Alpha-Version. Als Update installieren: Profile, Fortschritt und Einstellungen bleiben erhalten.
+
 ## 0.11.7-alpha (38) – 26.12.2026
 
 **Neu**
